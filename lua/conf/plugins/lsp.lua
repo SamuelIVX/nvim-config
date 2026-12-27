@@ -3,7 +3,11 @@ return {
   "neovim/nvim-lspconfig",
   tag = "v2.12.0",
   dependencies = {
-    { "mason-org/mason.nvim", tag = "v2.3.1", opts = {} },
+    {
+      "mason-org/mason.nvim",
+      tag = "v2.3.1",
+      opts = { registries = { "lua:conf.registry", "github:mason-org/mason-registry" } },
+    },
     { "mason-org/mason-lspconfig.nvim", tag = "v2.3.0" },
     { "hrsh7th/cmp-nvim-lsp", commit = "cbc7b02bb99fae35cb42f514762b89b5126651ef" },
   },

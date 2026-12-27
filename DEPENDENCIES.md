@@ -56,6 +56,12 @@ results; dependency pins alone do not prove platform compatibility.
 | lua-language-server | 3.19.2 | lua_ls |
 | jdtls | 1.61.0 | jdtls |
 
+The local Mason registry selects the Eclipse JDTLS milestone because the rolling
+snapshot timestamp no longer resolves the pinned release. When updating JDTLS,
+check the milestone timestamp and launcher filename in `lua/conf/registry/jdtls.lua`
+and run a clean restore plus `python3 setup.py verify --lsp`. Other packages use
+the standard Mason registry.
+
 The Mason receipt versions were queried after installation. npm packages can have
 their own transitive dependencies; this table is not a transitive dependency lock.
 Parser revisions are selected by the pinned Tree-sitter plugin. JSONC uses the
