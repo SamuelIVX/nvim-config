@@ -4,6 +4,10 @@
 Plugin specs and `lazy-lock.json` select editor code; `lua/conf/tools.lua` selects
 Mason server versions and parser languages. Downloads remain outside this repo.
 
+Offline verification checks the Mason executable for every pinned server and loads
+each parser from the profile's site directory. Run `python3 setup.py verify` after
+restoring tools. Use `--lsp` for actual server requests.
+
 ## System tools verified on this Mac
 
 Neovim 0.12.5 (Homebrew 0.12.5_1, native ARM64), Tree-sitter CLI 0.27.0,
